@@ -1479,6 +1479,11 @@ msgstr "Add to blocklist"
 msgid "Add to Favorite"
 msgstr "Add to Favorite"
 
+#. js-lingui-id: NgFERn
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Add to Favorites"
+msgstr "Add to Favorites"
+
 #. js-lingui-id: hKNhfF
 #: src/modules/settings/unsubscribe-topics/components/SettingsWorkspaceUnsubscribeTopicSection.tsx
 msgid "Add topic"
@@ -4997,6 +5002,11 @@ msgstr "Create custom view"
 msgid "Create date field"
 msgstr "Create date field"
 
+#. js-lingui-id: Z1cqnj
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Create new {objectLabel}"
+msgstr "Create new {objectLabel}"
+
 #. js-lingui-id: vY2Gfm
 #: src/modules/views/view-picker/components/ViewPickerCreateButton.tsx
 msgid "Create new view"
@@ -5050,6 +5060,12 @@ msgstr "Create the event as an all-day event"
 #: src/modules/views/view-picker/components/ViewPickerContentCreateMode.tsx
 msgid "Create view"
 msgstr "Create view"
+
+#. js-lingui-id: 3D0MXY
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Create View"
+msgstr "Create View"
 
 #. js-lingui-id: SiPp29
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -5920,6 +5936,7 @@ msgstr "delete"
 #: src/modules/ai/components/AiChatThreadDeleteConfirmationModal.tsx
 #: src/modules/ai/components/AiChatThreadItemMenu.tsx
 #: src/modules/blocknote-editor/components/CustomSideMenu.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
@@ -5967,6 +5984,11 @@ msgstr "Delete"
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Delete {fieldLabel} field?"
 msgstr "Delete {fieldLabel} field?"
+
+#. js-lingui-id: 2nRIIp
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Delete {objectLabel}"
+msgstr "Delete {objectLabel}"
 
 #. js-lingui-id: j/OgnL
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
@@ -6254,6 +6276,11 @@ msgstr "Desktop"
 #: src/modules/settings/roles/role-permissions/object-level-permissions/utils/objectPermissionKeyToHumanReadableText.ts
 msgid "destroy"
 msgstr "destroy"
+
+#. js-lingui-id: 2xxBws
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Destroy"
+msgstr "Destroy"
 
 #. js-lingui-id: YI3c7h
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectFormObjectLevel.tsx
@@ -6787,6 +6814,12 @@ msgstr "Edit Graph"
 #: src/modules/side-panel/hooks/useOpenWidgetSettingsInSidePanel.ts
 msgid "Edit iFrame"
 msgstr "Edit iFrame"
+
+#. js-lingui-id: NZubw3
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Edit Layout"
+msgstr "Edit Layout"
 
 #. js-lingui-id: /PoNoq
 #: src/modules/navigation-menu-item/display/dnd/hooks/useHandleAddToNavigationDrop.ts
@@ -7921,6 +7954,8 @@ msgid "Expires in {dateDiff}"
 msgstr "Expires in {dateDiff}"
 
 #. js-lingui-id: GS+Mus
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/object-record/record-index/export/hooks/useRecordIndexExportRecords.ts
 msgid "Export"
 msgstr "Export"
@@ -7935,10 +7970,20 @@ msgstr "Export ({exportedCount})"
 msgid "Export ({percentageValue}%)"
 msgstr "Export ({percentageValue}%)"
 
+#. js-lingui-id: 12/HVt
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Export {objectLabel}"
+msgstr "Export {objectLabel}"
+
 #. js-lingui-id: 2KAI4N
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Export CSV"
 msgstr "Export CSV"
+
+#. js-lingui-id: gcpThs
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Export View"
+msgstr "Export View"
 
 #. js-lingui-id: leUV74
 #: src/modules/settings/logic-functions/components/triggers/SettingsLogicFunctionWorkflowActionTriggerSection.tsx
@@ -9281,6 +9326,16 @@ msgstr "Hidden from email-domain discovery. Members and invitees still see it."
 msgid "Hide"
 msgstr "Hide"
 
+#. js-lingui-id: OlbYor
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Hide deleted"
+msgstr "Hide deleted"
+
+#. js-lingui-id: 0o1fj8
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Hide deleted {objectLabel}"
+msgstr "Hide deleted {objectLabel}"
+
 #. js-lingui-id: MuEcPp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 msgid "Hide empty category"
@@ -9653,9 +9708,15 @@ msgid "Implementation partners"
 msgstr "Implementation partners"
 
 #. js-lingui-id: l3s5ri
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
 msgid "Import"
 msgstr "Import"
+
+#. js-lingui-id: Hh/8Uh
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Import {objectLabel}"
+msgstr "Import {objectLabel}"
 
 #. js-lingui-id: sqOGcv
 #: src/modules/settings/accounts/components/SettingsAccountsMessageFolderCard.tsx
@@ -11967,7 +12028,13 @@ msgstr "Never shown at sign-in. Members use the workspace URL."
 msgid "New"
 msgstr "New"
 
+#. js-lingui-id: cCdkns
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "New {objectLabel}"
+msgstr "New {objectLabel}"
+
 #. js-lingui-id: LfvvW4
+#: src/modules/object-record/record-table/empty-state/components/RecordTableEmptyStateNoGroupNoRecordAtAll.tsx
 #: src/modules/side-panel/hooks/useOpenRecordInSidePanel.ts
 msgid "New {objectLabelSingular}"
 msgstr "New {objectLabelSingular}"
@@ -14006,6 +14073,11 @@ msgstr "Permanent deletion. Enter the number of days."
 msgid "Permanently Destroy"
 msgstr "Permanently Destroy"
 
+#. js-lingui-id: x1CdxO
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Permanently destroy {objectLabel}"
+msgstr "Permanently destroy {objectLabel}"
+
 #. js-lingui-id: 64gHBj
 #: src/modules/command-menu-item/engine-command/record/components/DestroyRecordsCommand.tsx
 msgid "Permanently Destroy {objectLabel}"
@@ -15059,6 +15131,11 @@ msgstr "Remove field"
 msgid "Remove filter"
 msgstr "Remove filter"
 
+#. js-lingui-id: uDbQPV
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Remove from Favorites"
+msgstr "Remove from Favorites"
+
 #. js-lingui-id: 9VZ6f0
 #: src/modules/navigation-menu-item/edit/side-panel/components/SidePanelEditOrganizeActions.tsx
 msgid "Remove from sidebar"
@@ -15331,11 +15408,13 @@ msgid "restore"
 msgstr "restore"
 
 #. js-lingui-id: yKu/3Y
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/information-banner/components/deleted-record/InformationBannerDeletedRecord.tsx
 msgid "Restore"
 msgstr "Restore"
 
 #. js-lingui-id: 8KyDbM
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/engine-command/record/components/RestoreRecordsCommand.tsx
 msgid "Restore {objectLabel}"
 msgstr "Restore {objectLabel}"
@@ -16100,6 +16179,11 @@ msgstr "See app page"
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
 msgid "See data model settings"
 msgstr "See data model settings"
+
+#. js-lingui-id: IgdMv5
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See deleted {objectLabel}"
+msgstr "See deleted {objectLabel}"
 
 #. js-lingui-id: oGROXc
 #: src/modules/settings/roles/role-permissions/object-level-permissions/components/SettingsRolePermissionsObjectLevelTableHeader.tsx
