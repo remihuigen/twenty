@@ -1008,6 +1008,7 @@ msgid "Account Deletion"
 msgstr "Accountverwijdering"
 
 #. js-lingui-id: bPwFdf
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/accounts/components/SettingsAccountsEditImapSmtpCaldavConnection.tsx
 #: src/modules/settings/accounts/components/SettingsAccountsNewImapSmtpCaldavConnection.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
@@ -1066,6 +1067,7 @@ msgid "Actions users can perform on this object"
 msgstr "Acties die gebruikers op dit object kunnen uitvoeren"
 
 #. js-lingui-id: FQBaXG
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
 #: src/modules/settings/data-model/object-details/components/SettingsObjectFieldDisabledActionDropdown.tsx
 #: src/modules/settings/data-model/objects/components/SettingsObjectInactiveMenuDropDown.tsx
@@ -1083,6 +1085,11 @@ msgstr "Activeren"
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Activate Enterprise Key"
 msgstr "Enterprise-sleutel activeren"
+
+#. js-lingui-id: tu8A/k
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Activate Workflow"
+msgstr "Workflow activeren"
 
 #. js-lingui-id: i7ur8L
 #: src/modules/settings/billing/hooks/useEndSubscriptionTrialPeriod.ts
@@ -1147,6 +1154,11 @@ msgstr "Groep toevoegen"
 #: src/modules/ai/components/suggested-prompts/default-suggested-prompts.ts
 msgid "Add a new company we're in touch with (e.g. name, website, industry). Details: "
 msgstr "Voeg een nieuw bedrijf toe waarmee we contact hebben (bijv. naam, website, branche). Details: "
+
+#. js-lingui-id: 4z3e0b
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Add a Node"
+msgstr "Node toevoegen"
 
 #. js-lingui-id: nGv1DN
 #: src/modules/side-panel/utils/getSidePanelSubPageTitle.ts
@@ -1592,6 +1604,7 @@ msgid "Admin panel"
 msgstr "Beheerpaneel"
 
 #. js-lingui-id: g1in8j
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/admin-panel/SettingsAdmin.tsx
 #: src/pages/settings/admin-panel/SettingsAdmin.tsx
@@ -1738,6 +1751,7 @@ msgid "Aggregate Chart"
 msgstr ""
 
 #. js-lingui-id: jsQZMk
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/components/SettingsAdminContent.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectForm.tsx
@@ -2489,6 +2503,7 @@ msgid "Approved Domains"
 msgstr "Goedgekeurde Domeinen"
 
 #. js-lingui-id: VDvaN2
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/components/SettingsAdminContent.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
@@ -2613,6 +2628,7 @@ msgid "Ascending"
 msgstr "Oplopend"
 
 #. js-lingui-id: xWEvuo
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 #: src/modules/side-panel/components/SidePanelAskAiInfo.tsx
@@ -3067,6 +3083,7 @@ msgid "Billed monthly"
 msgstr "Maandelijks gefactureerd"
 
 #. js-lingui-id: R+w/Va
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingContent.tsx
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
 #: src/modules/settings/billing/components/SettingsBillingPageLayout.tsx
@@ -3353,6 +3370,7 @@ msgid "Calendar widget"
 msgstr ""
 
 #. js-lingui-id: EUpfsd
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
@@ -3374,6 +3392,11 @@ msgstr "Landnummer"
 #: src/pages/settings/communications/SettingsWorkspaceCommunications.tsx
 msgid "Calls"
 msgstr "Oproepen"
+
+#. js-lingui-id: D02dD9
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Campaign"
+msgstr "Campagne"
 
 #. js-lingui-id: 06mPlO
 #: src/modules/activities/emails/hooks/useSendMessageCampaign.ts
@@ -3397,6 +3420,7 @@ msgstr "Kan je niet scannen? Kopieer de"
 
 #. js-lingui-id: dEgA5A
 #: src/modules/applications/components/AuthorizeActionButtons.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/front-components/components/FrontComponentExternalLinkModal.tsx
 #: src/modules/object-record/record-update-multiple/components/UpdateMultipleRecordsFooter.tsx
 #: src/modules/settings/billing/components/AddCreditCardModal.tsx
@@ -3425,6 +3449,11 @@ msgstr "Kredietbundelwijziging annuleren"
 #: src/modules/settings/billing/components/internal/SettingsBillingSubscriptionInfoModals.tsx
 msgid "Cancel credit pack switching?"
 msgstr "Kredietbundelwijziging annuleren?"
+
+#. js-lingui-id: HYLdMN
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Cancel Edition"
+msgstr "Bewerken annuleren"
 
 #. js-lingui-id: dV4HC5
 #: src/modules/settings/billing/components/internal/SettingsBillingSubscriptionInfoCardHeaderActions.tsx
@@ -4134,6 +4163,7 @@ msgid "Communication"
 msgstr ""
 
 #. js-lingui-id: chL5IG
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/community/SettingsCommunity.tsx
@@ -4200,8 +4230,19 @@ msgstr "Componentnaam"
 
 #. js-lingui-id: QOhkyl
 #: src/modules/activities/emails/components/EmailsCard.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 msgid "Compose"
-msgstr ""
+msgstr "Opstellen"
+
+#. js-lingui-id: jjRhGA
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Compose Campaign"
+msgstr "Campagne opstellen"
+
+#. js-lingui-id: avabab
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Compose Email"
+msgstr "E-mail opstellen"
 
 #. js-lingui-id: BglnOD
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesStatusSummaryCard.tsx
@@ -5007,10 +5048,15 @@ msgstr "Aangepaste weergave maken"
 msgid "Create date field"
 msgstr "Maak een dataveldaan"
 
-#. js-lingui-id: Z1cqnj
+#. js-lingui-id: JebCxX
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
-msgid "Create new {objectLabel}"
-msgstr "Nieuwe {objectLabel}"
+msgid "Create new {objectLabelSingular}"
+msgstr "Nieuwe {objectLabelSingular}"
+
+#. js-lingui-id: x65syA
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Create new Campaign"
+msgstr "Nieuwe campagne"
 
 #. js-lingui-id: vY2Gfm
 #: src/modules/views/view-picker/components/ViewPickerCreateButton.tsx
@@ -5618,6 +5664,7 @@ msgid "Data model"
 msgstr "Databasemodel"
 
 #. js-lingui-id: 4BuYDo
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 msgid "Data Model"
 msgstr "Gegevensmodel"
@@ -5763,6 +5810,7 @@ msgid "days trial"
 msgstr "dagen proefperiode"
 
 #. js-lingui-id: 5y3O+A
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
 #: src/modules/settings/security/components/SSO/SettingsSecuritySSORowDropdownMenu.tsx
 #: src/pages/settings/ai/SettingsSkillForm.tsx
@@ -5795,6 +5843,11 @@ msgstr "Deactiveer of verwijder deze vaardigheid"
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Deactivate this field"
 msgstr "Dit veld deactiveren"
+
+#. js-lingui-id: 4tpC8V
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Deactivate Workflow"
+msgstr "Workflow deactiveren"
 
 #. js-lingui-id: yAT3be
 #: src/modules/settings/data-model/fields/forms/components/text/constants/TextDataModelSelectOptions.ts
@@ -5941,6 +5994,7 @@ msgstr "verwijderen"
 #: src/modules/ai/components/AiChatThreadDeleteConfirmationModal.tsx
 #: src/modules/ai/components/AiChatThreadItemMenu.tsx
 #: src/modules/blocknote-editor/components/CustomSideMenu.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
@@ -6197,6 +6251,11 @@ msgstr "Verwijderd"
 msgid "Deleted {objectLabel}"
 msgstr "{objectLabel} verwijderd"
 
+#. js-lingui-id: 3YbUg3
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Deleted {objectLabelPlural}"
+msgstr "Verwijderde {objectLabelPlural}"
+
 #. js-lingui-id: oAhMKF
 #: src/modules/blocknote-editor/blocks/MentionInlineContent.tsx
 #: src/modules/mention/components/MentionRecordChip.tsx
@@ -6284,6 +6343,7 @@ msgstr "vernietigen"
 
 #. js-lingui-id: 2xxBws
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 msgid "Destroy"
 msgstr "Permanent verwijderen"
 
@@ -6361,6 +6421,11 @@ msgstr "Impersonatie uitschakelen"
 #: src/modules/page-layout/components/PageLayoutTabListNewTabDropdownContent.tsx
 msgid "Disabled"
 msgstr "Uitgeschakeld"
+
+#. js-lingui-id: zAg2B9
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Discard Draft"
+msgstr "Concept verwijderen"
 
 #. js-lingui-id: +K0AvT
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
@@ -6494,6 +6559,11 @@ msgstr "Domein is reeds in gebruik"
 msgid "Domain Setup"
 msgstr "Domein Instellingen"
 
+#. js-lingui-id: AZ4xlc
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Domains"
+msgstr "Domeinen"
+
 #. js-lingui-id: 7kVRe6
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
 msgid "Domains have to be smaller than 256 characters, cannot contain spaces and cannot contain any special characters."
@@ -6614,9 +6684,15 @@ msgid "Drop file here..."
 msgstr "Bestand hier neerzetten..."
 
 #. js-lingui-id: euc6Ns
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/side-panel/pages/page-layout/components/RegularTabSettingsContent.tsx
 msgid "Duplicate"
-msgstr ""
+msgstr "Dupliceren"
+
+#. js-lingui-id: MR2sZ1
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Duplicate Dashboard"
+msgstr "Dashboard dupliceren"
 
 #. js-lingui-id: qaE1sk
 #: src/modules/workflow/workflow-steps/components/WorkflowStepFooter.tsx
@@ -6627,6 +6703,11 @@ msgstr "Dupliceer knooppunt"
 #: src/modules/side-panel/pages/page-layout/components/WidgetSettingsFooter.tsx
 msgid "Duplicate widget"
 msgstr ""
+
+#. js-lingui-id: 2RpRNn
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Duplicate Workflow"
+msgstr "Workflow dupliceren"
 
 #. js-lingui-id: cheWPw
 #: src/modules/object-record/record-field-list/record-detail-section/duplicate/components/RecordDetailDuplicatesSection.tsx
@@ -6755,6 +6836,7 @@ msgstr "eddy@gmail.com, @apple.com"
 
 #. js-lingui-id: ePK91l
 #: src/modules/activities/emails/recipients/components/EmailRecipientChipMenuContent.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/navigation-menu-item/edit/side-panel/hooks/useNavigationMenuItemEditOrganizeActions.ts
 #: src/modules/object-record/record-field/ui/form-types/components/FormMultiSelectFieldInput.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
@@ -6785,6 +6867,11 @@ msgstr "Account bewerken"
 #: src/modules/layout-customization/hooks/useEnterLayoutCustomizationMode.ts
 msgid "Edit actions"
 msgstr "Acties bewerken"
+
+#. js-lingui-id: GpnfNN
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Edit Dashboard"
+msgstr "Dashboard bewerken"
 
 #. js-lingui-id: DMIYL8
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
@@ -7031,6 +7118,7 @@ msgid "Email/Domain"
 msgstr "E-mail/domein"
 
 #. js-lingui-id: BXEcos
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/accounts/components/SettingsAccountsSettingsSection.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccountsEmails.tsx
@@ -7915,6 +8003,7 @@ msgid "Expected Response Body"
 msgstr "Verwachte antwoordtekst"
 
 #. js-lingui-id: bKBhgb
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/profile/appearance/components/SettingsExperience.tsx
 #: src/pages/settings/profile/appearance/components/SettingsExperience.tsx
@@ -7961,6 +8050,7 @@ msgstr "Verloopt over {dateDiff}"
 #. js-lingui-id: GS+Mus
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/object-record/record-index/export/hooks/useRecordIndexExportRecords.ts
 msgid "Export"
 msgstr "Exporteren"
@@ -7984,6 +8074,11 @@ msgstr "{objectLabel} exporteren"
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Export CSV"
 msgstr "CSV exporteren"
+
+#. js-lingui-id: q46CjD
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Export to PDF"
+msgstr "Exporteren naar PDF"
 
 #. js-lingui-id: gcpThs
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
@@ -8921,6 +9016,7 @@ msgid "Gemini CLI"
 msgstr "Gemini CLI"
 
 #. js-lingui-id: Weq9zb
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuOpenContent.tsx
 #: src/modules/page-layout/widgets/fields/hooks/useFieldsWidgetGroupsForDisplay.ts
 #: src/modules/settings/admin-panel/apps/components/SettingsAdminApps.tsx
@@ -9031,18 +9127,99 @@ msgstr "Globale zoekopdracht"
 msgid "Go back"
 msgstr "Ga terug"
 
+#. js-lingui-id: yLNxLB
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Accounts Settings"
+msgstr "Naar accountinstellingen gaan"
+
+#. js-lingui-id: bXK4Dw
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Admin Panel Settings"
+msgstr "Naar instellingen voor het beheerpaneel gaan"
+
+#. js-lingui-id: PURhOU
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to AI Settings"
+msgstr "Naar AI-instellingen gaan"
+
+#. js-lingui-id: 9c7c5Q
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Apps Settings"
+msgstr "Naar appinstellingen gaan"
+
 #. js-lingui-id: Hb4Cgz
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 #: src/pages/settings/enterprise/SettingsEnterprise.tsx
 msgid "Go to billing portal"
 msgstr "Ga naar het factureringsportaal"
 
+#. js-lingui-id: f0UZyy
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Billing Settings"
+msgstr "Naar factureringsinstellingen gaan"
+
+#. js-lingui-id: grGWgf
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Calendars Settings"
+msgstr "Naar agenda-instellingen gaan"
+
+#. js-lingui-id: XYZBO5
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Community Settings"
+msgstr "Naar community-instellingen gaan"
+
+#. js-lingui-id: xzAcR6
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Data Model Settings"
+msgstr "Naar instellingen voor het gegevensmodel gaan"
+
+#. js-lingui-id: m+Jq8B
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Domains Settings"
+msgstr "Naar domeininstellingen gaan"
+
 #. js-lingui-id: dHvI9O
 #: src/modules/workflow/components/OverrideWorkflowDraftConfirmationModal.tsx
 msgid "Go to Draft"
 msgstr "Ga naar concept"
 
+#. js-lingui-id: vijApc
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Emails Settings"
+msgstr "Naar e-mailinstellingen gaan"
+
+#. js-lingui-id: hGyIXg
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Experience Settings"
+msgstr "Naar ervaringsinstellingen gaan"
+
+#. js-lingui-id: 7NpkPs
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to General Settings"
+msgstr "Naar algemene instellingen gaan"
+
+#. js-lingui-id: t4V8bk
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to MCP & APIs Settings"
+msgstr "Naar MCP- en API-instellingen gaan"
+
+#. js-lingui-id: NAtWEL
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Members Settings"
+msgstr "Naar ledeninstellingen gaan"
+
+#. js-lingui-id: 2MkyHT
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Roles Settings"
+msgstr "Naar rolinstellingen gaan"
+
+#. js-lingui-id: x4VP/P
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Go to Security Settings"
+msgstr "Naar beveiligingsinstellingen gaan"
+
 #. js-lingui-id: mT57+Q
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/object-record/record-table/empty-state/components/RecordTableEmptyStateRemote.tsx
 #: src/modules/views/view-picker/components/ViewPickerCreateButton.tsx
 #: src/modules/views/view-picker/components/ViewPickerCreateButton.tsx
@@ -9333,13 +9510,14 @@ msgstr "Verbergen"
 
 #. js-lingui-id: OlbYor
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 msgid "Hide deleted"
 msgstr "Verwijderde verbergen"
 
-#. js-lingui-id: 0o1fj8
+#. js-lingui-id: B4dPub
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
-msgid "Hide deleted {objectLabel}"
-msgstr "Verwijderde {objectLabel} verbergen"
+msgid "Hide deleted {objectLabelPlural}"
+msgstr "Verwijderde {objectLabelPlural} verbergen"
 
 #. js-lingui-id: MuEcPp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
@@ -9714,14 +9892,15 @@ msgstr "Implementatiepartners"
 
 #. js-lingui-id: l3s5ri
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
 msgid "Import"
 msgstr "Importeren"
 
-#. js-lingui-id: Hh/8Uh
+#. js-lingui-id: 29+qV2
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
-msgid "Import {objectLabel}"
-msgstr "{objectLabel} importeren"
+msgid "Import {objectLabelPlural}"
+msgstr "{objectLabelPlural} importeren"
 
 #. js-lingui-id: sqOGcv
 #: src/modules/settings/accounts/components/SettingsAccountsMessageFolderCard.tsx
@@ -11419,6 +11598,7 @@ msgid "MCP"
 msgstr "MCP"
 
 #. js-lingui-id: r9gSmi
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/developers/components/SettingsDevelopersWebhookForm.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
@@ -11480,6 +11660,7 @@ msgid "Member removed from workspace"
 msgstr ""
 
 #. js-lingui-id: wlQNTg
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/modules/settings/roles/role-assignment/components/SettingsRoleAssignmentTable.tsx
@@ -11506,9 +11687,16 @@ msgid "Members & invitees"
 msgstr "Leden en genodigden"
 
 #. js-lingui-id: UODtG8
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/object-record/record-merge/components/MergeRecordsFooter.tsx
 msgid "Merge"
 msgstr "Samenvoegen"
+
+#. js-lingui-id: rPeiFM
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Merge {objectLabelPlural}"
+msgstr "{objectLabelPlural} samenvoegen"
 
 #. js-lingui-id: d2c8f+
 #: src/modules/object-record/record-merge/hooks/useMergeRecordsContainerTabs.ts
@@ -11966,6 +12154,16 @@ msgstr "Naam van je werkruimte"
 msgid "Navbar"
 msgstr "Navigatiebalk"
 
+#. js-lingui-id: 3iSsSA
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Navigate to next {objectLabelSingular}"
+msgstr "Naar volgende {objectLabelSingular} gaan"
+
+#. js-lingui-id: /BSJnN
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Navigate to previous {objectLabelSingular}"
+msgstr "Naar vorige {objectLabelSingular} gaan"
+
 #. js-lingui-id: 4Ck4YQ
 #: src/modules/ai/constants/action-tool-status-labels.constant.ts
 msgid "Navigated in the app"
@@ -12033,12 +12231,8 @@ msgstr "Nooit getoond bij het aanmelden. Leden gebruiken de URL van de werkruimt
 msgid "New"
 msgstr "Nieuw"
 
-#. js-lingui-id: cCdkns
-#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
-msgid "New {objectLabel}"
-msgstr "Nieuwe {objectLabel}"
-
 #. js-lingui-id: LfvvW4
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/object-record/record-table/empty-state/components/RecordTableEmptyStateNoGroupNoRecordAtAll.tsx
 #: src/modules/side-panel/hooks/useOpenRecordInSidePanel.ts
 msgid "New {objectLabelSingular}"
@@ -12078,6 +12272,11 @@ msgstr "Nieuwe AI-aanbieder"
 #: src/pages/settings/security/SettingsSecurityApprovedAccessDomain.tsx
 msgid "New Approved Access Domain"
 msgstr "Nieuw goedgekeurd toegangsdomoen"
+
+#. js-lingui-id: yGfI61
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "New Campaign"
+msgstr "Nieuwe campagne"
 
 #. js-lingui-id: hIQkLb
 #: src/modules/ai/components/AiChatThreadsList.tsx
@@ -14410,6 +14609,11 @@ msgstr "Vorige"
 msgid "Previous 7 days"
 msgstr "Vorige 7 dagen"
 
+#. js-lingui-id: 2WAUd8
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Previous AI Chats"
+msgstr "Eerdere AI-chats"
+
 #. js-lingui-id: KaMwgJ
 #: src/modules/object-record/record-calendar/components/RecordCalendarTopBar.tsx
 msgid "Previous period"
@@ -15259,6 +15463,7 @@ msgstr "Replit-installatielinks vereisen een HTTPS MCP-URL."
 
 #. js-lingui-id: ImOQa9
 #: src/modules/activities/emails/components/EmailThreadBottomBar.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/page-layout/widgets/email-thread/components/EmailThreadComposer.tsx
 #: src/modules/side-panel/hooks/useOpenComposeEmailInSidePanel.ts
 msgid "Reply"
@@ -15414,6 +15619,7 @@ msgstr "herstel"
 
 #. js-lingui-id: yKu/3Y
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/information-banner/components/deleted-record/InformationBannerDeletedRecord.tsx
 msgid "Restore"
 msgstr "Herstel"
@@ -15449,6 +15655,7 @@ msgstr "Hervatten"
 
 #. js-lingui-id: 6gRgw8
 #: src/modules/ai/components/AiChatErrorMessage.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobRowDropdownMenu.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminRetryJobsConfirmationModal.tsx
 #: src/pages/onboarding/PaymentSuccess.tsx
@@ -15571,6 +15778,7 @@ msgid "roles"
 msgstr "rollen"
 
 #. js-lingui-id: 5dJK4M
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectForm.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/modules/settings/roles/role/components/SettingsRole.tsx
@@ -15699,6 +15907,7 @@ msgid "Saturday"
 msgstr "Zaterdag"
 
 #. js-lingui-id: tfDRzk
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/components/SaveAndCancelButtons/SaveButton.tsx
 #: src/pages/settings/data-model/new-field/SettingsObjectNewFieldConfigure.tsx
 msgid "Save"
@@ -15713,6 +15922,11 @@ msgstr "Bespaar 25% bij jaarlijkse facturatie"
 #: src/modules/views/components/UpdateViewButtonGroup.tsx
 msgid "Save as new view"
 msgstr "Opslaan als nieuwe weergave"
+
+#. js-lingui-id: 7GK4Vt
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Save Dashboard"
+msgstr "Dashboard opslaan"
 
 #. js-lingui-id: 7byqGp
 #: src/modules/layout-customization/hooks/useEnterLayoutCustomizationMode.ts
@@ -15783,6 +15997,7 @@ msgid "SDK"
 msgstr "SDK"
 
 #. js-lingui-id: A1taO8
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 #: src/modules/navigation/components/MobileNavigationBar.tsx
@@ -16148,6 +16363,7 @@ msgid "Secret Access Key"
 msgstr "Geheime toegangssleutel"
 
 #. js-lingui-id: a3LDKx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/billing/constants/SettingsBillingPlanComparisonRows.ts
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/pages/settings/general/SettingsGeneral.tsx
@@ -16170,6 +16386,11 @@ msgstr "Zie"
 msgid "See {objectLabelPlural}"
 msgstr "Bekijk {objectLabelPlural}"
 
+#. js-lingui-id: T7LCe3
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Active Version"
+msgstr "Actieve versie bekijken"
+
 #. js-lingui-id: R+sqCn
 #: src/modules/page-layout/widgets/components/WidgetActionFieldSeeAll.tsx
 msgid "See all {relationLabelPlural} linked to this record"
@@ -16185,10 +16406,10 @@ msgstr "App-pagina bekijken"
 msgid "See data model settings"
 msgstr "Instellingen voor het gegevensmodel bekijken"
 
-#. js-lingui-id: IgdMv5
+#. js-lingui-id: nTgzRr
 #: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
-msgid "See deleted {objectLabel}"
-msgstr "Verwijderde {objectLabel} bekijken"
+msgid "See deleted {objectLabelPlural}"
+msgstr "Verwijderde {objectLabelPlural} bekijken"
 
 #. js-lingui-id: oGROXc
 #: src/modules/settings/roles/role-permissions/object-level-permissions/components/SettingsRolePermissionsObjectLevelTableHeader.tsx
@@ -16215,6 +16436,31 @@ msgstr "Records bekijken"
 #: src/modules/settings/roles/role-permissions/objects-permissions/components/SettingsRolePermissionsObjectsSection.tsx
 msgid "See Records on All Objects"
 msgstr "Bekijk gegevens op alle objecten"
+
+#. js-lingui-id: dcr/0m
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Runs"
+msgstr "Uitvoeringen bekijken"
+
+#. js-lingui-id: GtENl6
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Version"
+msgstr "Versie bekijken"
+
+#. js-lingui-id: I3NHuN
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Versions"
+msgstr "Versies bekijken"
+
+#. js-lingui-id: qhdneQ
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Versions History"
+msgstr "Versiegeschiedenis bekijken"
+
+#. js-lingui-id: TVoxl2
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "See Workflow"
+msgstr "Workflow bekijken"
 
 #. js-lingui-id: eQ3co2
 #: src/pages/settings/data-model/SettingsObjects.tsx
@@ -16460,6 +16706,7 @@ msgid "Select your preferred language"
 msgstr "Selecteer je voorkeurstaal"
 
 #. js-lingui-id: JlFcis
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/page-layout/widgets/email-thread/components/EmailThreadComposer.tsx
 #: src/modules/side-panel/pages/compose-email/components/SidePanelComposeEmailPage.tsx
 msgid "Send"
@@ -16470,6 +16717,11 @@ msgstr "Verzenden"
 msgid "Send an invite email to your team"
 msgstr "Stuur een uitnodigingsmail naar je team"
 
+#. js-lingui-id: b7hiQs
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Send Campaign"
+msgstr "Campagne verzenden"
+
 #. js-lingui-id: 65dxv8
 #: src/modules/workflow/workflow-run/observability/WorkflowRunStepLogsEmailDetail.tsx
 msgid "Send email"
@@ -16477,6 +16729,7 @@ msgstr "E-mail verzenden"
 
 #. js-lingui-id: i/TzEU
 #: src/modules/activities/emails/components/EmptyInboxPlaceholder.tsx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useActionRolePermissionFlagConfig.ts
 msgid "Send Email"
 msgstr "E-mail verzenden"
@@ -16497,9 +16750,10 @@ msgid "Send test email"
 msgstr ""
 
 #. js-lingui-id: 89aQ3n
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/side-panel/hooks/useOpenSendCampaignTestInSidePanel.ts
 msgid "Send Test Email"
-msgstr ""
+msgstr "Teste-mail verzenden"
 
 #. js-lingui-id: LFupHB
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
@@ -16662,6 +16916,7 @@ msgid "Setting up your <0>database</0>..."
 msgstr "Uw <0>database</0> opzetten..."
 
 #. js-lingui-id: Tz0i8g
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/navigation/components/NavigationDrawerOtherSection.tsx
 #: src/modules/navigation/components/SettingsNavigationDrawer.tsx
 #: src/modules/navigation/components/SettingsNavigationDrawer.tsx
@@ -17308,6 +17563,11 @@ msgstr "Opties voor stapfiltergroep"
 msgid "Step filter options"
 msgstr "Opties voor stapfilter"
 
+#. js-lingui-id: ygCKqB
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Stop"
+msgstr "Stoppen"
+
 #. js-lingui-id: I8EmDx
 #: src/modules/information-banner/components/impersonate/InformationBannerIsImpersonating.tsx
 msgid "Stop impersonating"
@@ -17797,6 +18057,7 @@ msgid "Terms of Service"
 msgstr "Dienstvoorwaarden"
 
 #. js-lingui-id: NnH3pK
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionCodeEditorTab.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
@@ -17813,6 +18074,11 @@ msgstr "Test"
 #: src/modules/activities/emails/hooks/useSendMessageCampaignTest.ts
 msgid "Test email sent to {0}"
 msgstr ""
+
+#. js-lingui-id: bU9B27
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Test Workflow"
+msgstr "Workflow testen"
 
 #. js-lingui-id: 3nWPN6
 #: src/modules/settings/logic-functions/components/tabs/SettingsLogicFunctionTestTab.tsx
@@ -18465,10 +18731,20 @@ msgstr "Hiermee wordt {0} ingetrokken voor {userLabel}."
 msgid "Thought"
 msgstr "Gedachte"
 
+#. js-lingui-id: 5g/sE8
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Tidy up"
+msgstr "Opschonen"
+
 #. js-lingui-id: Vqn9Z1
 #: src/modules/workflow/workflow-diagram/components/WorkflowDiagramRightClickCommandMenu.tsx
 msgid "Tidy up workflow"
 msgstr "Werkstroom opruimen"
+
+#. js-lingui-id: sweMEg
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Tidy up Workflow"
+msgstr "Workflow opschonen"
 
 #. js-lingui-id: umgyhx
 #: src/modules/settings/members/components/MemberNameFields.tsx
@@ -19349,6 +19625,8 @@ msgid "update"
 msgstr "bijwerken"
 
 #. js-lingui-id: EkH9pt
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/information-banner/components/billing/InformationBannerBillingSubscriptionPaused.tsx
 #: src/modules/settings/unsubscribers/components/SettingsUnsubscribePreview.tsx
 #: src/pages/settings/applications/components/SettingsApplicationTableRow.tsx
@@ -19359,6 +19637,11 @@ msgstr "Bijwerken"
 #: src/modules/object-record/record-update-multiple/components/UpdateMultipleRecordsContainer.tsx
 msgid "Update {contextStoreNumberOfSelectedRecords} records"
 msgstr "Werk {contextStoreNumberOfSelectedRecords} records bij"
+
+#. js-lingui-id: LMjQtQ
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Update {objectLabelPlural}"
+msgstr "{objectLabelPlural} bijwerken"
 
 #. js-lingui-id: XeFxgX
 #: src/modules/information-banner/components/billing/InformationBannerFailPaymentInfo.tsx
@@ -19685,6 +19968,11 @@ msgstr "Gebruiksgebeurtenissen"
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceBillingContent.tsx
 msgid "Usage period"
 msgstr "Gebruiksperiode"
+
+#. js-lingui-id: QOJEhr
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
+msgid "Use as Draft"
+msgstr "Als concept gebruiken"
 
 #. js-lingui-id: 6kLyt5
 #: src/modules/auth/sign-in-up/components/internal/SignInUpTwoFactorAuthenticationProvision.tsx
@@ -20073,6 +20361,7 @@ msgid "View not shared"
 msgstr "Weergave niet gedeeld"
 
 #. js-lingui-id: ecVcAx
+#: src/modules/command-menu-item/display/utils/interpolateCommandMenuItemFields.ts
 #: src/modules/command-menu-item/engine-command/constants/EngineComponentKeyHeadlessComponentMap.tsx
 msgid "View Previous AI Chats"
 msgstr "Bekijk Vorige AI-chats"
